@@ -28,3 +28,7 @@ iso.org.dod.internet.mgmt.mib-2 | 1.3.6.1.2.1 |
 iso.org.dod.internet.mgmt.mib-2.upsMIB | 1.3.6.1.2.1.33 | uninteruptable power supply (UPS)
 iso.org.dod.internet.mgmt.mib-2.99 | 1.3.6.1.2.1.99 | sensors
 iso.org.dod.internet.mgmt.mib-2.powerEthernetMIB | 1.3.6.1.2.1.105 | PoE
+
+## References
+
+[MIB files repository](https://www.circitor.fr/Mibs/Mibs.php)
